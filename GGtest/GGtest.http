@@ -1,0 +1,6 @@
+@GGtest_HostAddress = http://localhost:5011
+
+GET {{GGtest_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
